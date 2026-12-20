@@ -8,6 +8,11 @@ Nesse curso você vai dominar todo o **git** e **github** _do zero ao profisiona
 * Git avançado
 * Usando github de forma profissional
 
+1. Começando com git
+2. Aprendendo sobre branches
+3. Git avançado
+4. Usando github de forma profissional
+
 ### Rede social:
 [Instagram](https://instagram.com/nicole_ccosta) 
 
