@@ -42,9 +42,9 @@ function showname(name)
     <spam>Curso Git<spam>
 </h1>
 
-**css padrão do projeto**
-```css
-.título{
+**CSS padrão do projeto**
+```CSS
+.titulo{
     background-color:#FFF
     color: #FF0000
     }
