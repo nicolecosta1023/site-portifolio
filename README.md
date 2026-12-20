@@ -55,6 +55,13 @@ function showname(name)
     }
 ```
 
+Propriedade | Descreção 
+----------- | --------
+Name | Para informar o nome do usuário 
+Size | Para definir tamanho do campo
+Background | Cor de fundo da área em HEX
+Onpress | Função chamada quandoclicar no botão
+
 
 
 
