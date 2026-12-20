@@ -22,6 +22,34 @@ Nesse curso você vai dominar todo o **git** e **github** _do zero ao profisiona
 >
 >Segunda área destada
 
+**Comando para rodar o projeto:**
+
+```
+npm start
+```
+
+**Exemplo de uso do script**
+```js
+function showname(name)
+{return "Bem bindo: + name;"
+}
+```
+
+**Uso do componente HTML**
+```html
+<h1>
+    Título do projeto
+    <spam>Curso Git<spam>
+</h1>
+
+**css padrão do projeto**
+```css
+.título{
+    background-color:#FFF
+    color: #FF0000
+    }
+```
+
 
 
 
