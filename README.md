@@ -27,7 +27,7 @@ Nesse curso você vai dominar todo o **git** e **github** _do zero ao profisiona
 >
 >Segunda área destada
 
-**Comando para rodar o projeto:**
+### Comando para rodar o projeto:
 
 ```
 npm start
