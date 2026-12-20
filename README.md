@@ -18,6 +18,9 @@ Nesse curso você vai dominar todo o **git** e **github** _do zero ao profisiona
 
 ### Rede social:
 [Instagram](https://instagram.com/nicole_ccosta) 
+>Este é um blockquote, usado para destacar alguma área. 
+>
+>Segunda área destada
 
 
 
