@@ -2,6 +2,11 @@
 # Bem vindo a curso Git e Github
 Nesse curso você vai dominar todo o **git** e **github** _do zero ao profisional._
 
+**Ultimas updates:**
+- [X] Site responsivo
+- [] Login com facebook. 
+- [] Pagina sobrea empresa
+
 ## Módulos:
 * Começando com git
 * Aprendendo sobre branches
@@ -45,7 +50,7 @@ function showname(name)
 **CSS padrão do projeto**
 ```CSS
 .titulo{
-    background-color:#FFF
+    background-color: #FFF
     color: #FF0000
     }
 ```
