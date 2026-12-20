@@ -3,7 +3,14 @@
 Nesse curso você vai dominar todo o **git** e **github** _do zero ao profisional._
 
 ## Módulos:
-_Entendendo o que é **git**, Aprendendo sobre **repositórios**, Trabalhando com **branches**_
+* Começando com git
+* Aprendendo sobre branches
+* Git avançado
+* Usando github de forma profissional
+
+### Rede social:
+[Instagram](https://instagram.com/nicole_ccosta) 
+
 
 
 
